@@ -1,1 +1,336 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <meta charset="UTF-8">
+    <title>Personal Webpage Design</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Monomakh&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0px;
+        padding: 0px;
+        background-color: #FFFFFF;
+        color: #000000;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font family: "Monomakh", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        color: #000000;
+      }
+
+      h1 {
+        font-size: 100px;
+        text-align: center;
+        color: #FFFFFF;
+      }
+
+      h2 {
+        font-size: 35px;
+        line-height: 1.2;
+        margin-top: 10px;
+      }
+
+      h3 {
+        font-size: 17px;
+        line-height: 1.6;
+        margin-top: 12px;
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #000000;
+      }
+
+      nav {
+        padding: 20px 60px;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0px;
+        padding: 0px;
+        text-align: center;
+      }
+
+      nav li {
+        display: inline-block;
+        margin-left: 25px;
+        font-size: 20px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #000000;
+
+      }
+
+      nav a:hover {
+        color: green;
+      }
+
+      .hero {
+        background-position: center;
+        background-size: cover;
+        padding: 35px;
+        height: 500px;
+        background-image: url("xinjiang.jpg");
+        object-fit: cover;
+      }
+
+      .destination {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 45px 45px 0px 45px;
+      }
+      .destination-heading {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 45px 45px 0px 45px;
+      }
+
+      .grid-item {
+        padding: 15px;
+        margin: 10px;
+      }
+
+      .grid-item img {
+        border-radius: 15px;
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+
+      }
+
+      .grid-item h3 {
+        font-size: 17px;
+        margin-top: 12px;
+        margin-bottom: 5px;
+      }
+
+      .grid-item p {
+        font-size: 12px;
+        margin-top: 5px;
+        color: #000000;
+      }
+
+      .about-container {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        gap: 0px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 60px 45px 20px 45px;
+      }
+
+      .about-item {
+        padding: 20px;
+      }
+
+      .about-item p {
+        font-size: 15px;
+      }
+
+      .about-item img {
+        border-radius: 15px;
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+
+      }
+
+      .intro {
+        text-align: center;
+        color: #000000;
+        padding: 40px 100px;
+      }
+
+      .intro p {
+        font-size: 14px;
+      }
+
+      .tour-container {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        gap: 0px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px 30px;
+      }
+
+      .tour-item {
+        margin: 10px;
+        padding: 15px;
+      }
+
+      .tour-item p {
+        font-size: 14px;
+      }
+
+      .tour-item img {
+        height: 210px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+        .tour-heading {
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 35px 45px 0px 45px;
+      
+      }
+      .tour.heading p {
+        font-size: 14px;
+      }
+
+      .booking {
+        text-align: center;
+        padding: 60px 70px;
+        max-width: 1200px;
+        margin: 0 auto;
+
+      }
+
+      .booking h2 {
+        margin: 15px auto;
+      }
+
+      .booking p {
+        max-width: 700px;
+        font-size: 14px;
+        margin: 20px auto;
+      }
+
+      .booking img {
+        border-radius: 20px;
+        height: 200px;
+        width: 100%;
+        margin-top: 30px;
+        object-fit: cover;
+      }
+    </style>
+
+  </head>
+
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">DESTINATION</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">BOOK NOW</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>A Journey To The South</h1>
+    </div>
+
+    <div class="destination-heading">
+    <p>DESTINATION</p>
+    <h2>Explore new places and create lasting memories</h2>
+</div>
+    
+    <div class="destination">
+        
+        <div class="grid-item">
+        <img src="kunming.jpg" alt="image of kunmming seashore">
+        <h3>Erhai River</h3>
+        <p>From $500 / Per Person</p>
+      </div>
+
+      <div class="grid-item">
+        <img src="erhai.jpg" alt="image of erhai lake pathway">
+        <h3>Li Jiang</h3>
+        <p>From $800 / Per Person</p>
+      </div>
+
+      <div class="grid-item">
+        <img src="dalitown.jpg" alt="image of dali old town">
+        <h3>Dali Town</h3>
+        <p>From $600 / Per Person</p>
+      </div>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-item">
+        <p>WHO WE ARE</p>
+        <h2>Step Off The Map and Make Every Step Count</h2>
+        <p>We create thoughtful travel experiences that help you discover beautiful places, meet new people, and enjoy every moment of the journey.</p>
+      </div>
+      
+      <div class="about-item">
+        <img src="dali3.jpg" alt="image of dali mountain landscape">
+      </div>
+    </div>
+    
+    <div class="intro">
+      <p>
+        Travel is more than visiting somewhere new. It is about discovering different cultures, enjoying scenery, and making memories that stay with you. 
+      </p>
+    </div>
+    
+    <div class="tour-heading">
+      
+        <p>OUR TOUR</p>
+        <h2>
+          Explore Traveller stories and discover their favourite memories
+        </h2>
+  
+        </div>
+    
+    <div class="tour-container">
+  
+      <div class="tour-item">
+        <img src="dali2.jpg" alt="image of dali mountain view">
+        <p>
+          Discover local history and visit sepcial places with local guide
+        </p>
+      </div>
+      
+      <div class="tour-item">
+        <img src="dali.jpg" alt="image of dali river landscape">
+        <p>
+          Enjoy peaceful views, fresh air, and beautiful landscape along the way.
+        </p>
+      </div>
+      
+      <div class="tour-item">
+        <img src="yunnan2.jpg" alt="image of yunnan old town">
+      <p>
+        Explore charming streets, try local food, and experience their culture
+      </p>
+    </div>
+  </div>
+  
+    <div class="booking">
+      <p>
+        BOOK YOUR TRIP
+      </p>
+      
+      <p>
+        Start planning your next adventure. Discover new destinations, enjoy scenery, and make unforgettable memories.
+      </p>
+      
+      <img src="bus.jpg" alt="image of tour bus driving">
+      
+    </div>
+  </body>
+</html>
+    
+  
+
+   
