@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <meta charset="UTF-8">
+    <title>Personal Webpage Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        font-family: "Libre Franklin", sans-serif;
+        font-style: normal;
+        margin: 0px;
+        padding: 0px;
+        background-color: #ffffff;
+        color: #000000;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        background-color: #FFFFFF;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Noto Serif Display", serif;
+        font-weight: 400;
+        font-style: normal;
+        color: #000000;
+
+      }
+
+      h1 {
+        font-size: 100px;
+        text-align: left;
+        color: #FFFFFF;
+      }
+
+      h2 {
+        font-family: "Noto Serif Display", serif;
+        font-size: 42px;
+        line-height: 1.2;
+        margin-top: 10px;
+        margin-bottom: 15px;
+        text-align: left;
+      }
+
+      h3 {
+        font-size: 25px;
+        margin-top: 20px;
+        margin-bottom: 0px;
+        text-align: left;
+      }
+
+      p {
+        font-size: 20px;
+        line-height: 1.4;
+        color: #000000;
+        margin-top: 0px;
+
+
+
+      }
+
+      nav {
+        padding: 20px 60px;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0px;
+        padding: 0px;
+        text-align: center;
+      }
+
+      nav li {
+        display: inline-block;
+        margin-left: 25px;
+        font-size: 20px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #000000;
+
+      }
+
+      nav a:hover {
+        color: green;
+      }
+
+      .hero {
+        background-position: center;
+        background-size: cover;
+        padding: 35px;
+        height: 500px;
+        background-image: url("guangzhou2.jpg");
+        display: flex;
+        /* Used W3school css center align */
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-family: "DM Serif Display", serif;
+        margin: 10px;
+        width: 50%;
+        line-height: 1;
+      }
+
+
+      .destination {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 30px;
+        padding: 80px 60px 30px;
+      }
+
+      .grid-item {
+        padding: 20px;
+      }
+
+
+      .grid-item img {
+        height: 500px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+
+
+      .process-container {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 30px;
+        padding: 30px 60px;
+      }
+
+      .process-item {
+        padding: 20px;
+      }
+
+
+      .process-item img {
+        height: 500px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+
+      .blog-container {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+        gap: 0px;
+        padding: 20px 20px 50px;
+      }
+
+      .blog-item {
+        padding: 10px;
+      }
+
+      .blog-item h2 {
+        text-align: center;
+      }
+
+      .blog-item h3 {
+        padding-bottom: 25px;
+      }
+
+      .blog-item p {
+        text-align: left;
+        padding-top: 25px;
+        margin-bottom: 0px;
+
+      }
+
+      .blog-item img {
+        height: 230px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+      
+      .contact {
+        padding: 50px 80px;
+        text-align: center;
+      }
+      
+      .contact h2 {
+        text-align: center;
+      }
+      
+      .contact p {
+        margin-bottom: 25px; 
+      }
+      
+      .contact a {
+        display: inline-block;
+        padding: 12px 25px;
+        border-radius: 5px;
+        text-decoration: none;
+        background-color: grey;
+        color: #FFFFFF;
+      }
+      
+      .contact a:hover {
+        background-color: gold;
+      }
+
+      
+    </style>
+
+
+  </head>
+  <body>
+
+    <div class="container">
+
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="cuisine.html">CUISINE</a></li>
+          <li><a href="explore.html">EXPLORE</a></li>
+        </ul>
+      </nav>
+
+      <header class="hero">
+        <h1> A Journey To The South</h1>
+      </header>
+
+      <div class="destination">
+        <div class="grid-item">
+
+          <h2>
+            Explore the Beauty of Guangzhou
+          </h2>
+
+          <p>
+            Discover different destinations and choose the perfect place for your next adventure
+          </p>
+
+        </div>
+        <div class="grid-item">
+          <img src="cathedral.jpg" alt="image of Sacred Heart Cathedral">
+        </div>
+
+
+      </div>
+
+      <div class="process-container">
+        <div class="process-item">
+          <img src="tianhe.jpg" alt="image of tianhe area">
+        </div>
+
+        <div class="process-item">
+          <h2>
+            Canton Tower Ticket Booking Process
+          </h2>
+
+          <h3>
+            Visit the Official Website
+          </h3>
+
+          <p>
+            Go to the Canton Tower official website and find the ticket booking section.
+          </p>
+
+          <h3>Book A Ticket</h3>
+
+          <p>
+            Select your preferred travel dates and book your ticket for the journey
+          </p>
+
+          <h3>
+            Complete Payment</h3>
+
+          <p>
+            Review your booking details and pay using an accepted payment method.
+          </p>
+
+          <h3>Arrive and Enter</h3>
+          <p>
+            Get ready to explore beautiful scenery, experience local culture, and make unforgettable memories
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="blog-item">
+        <h2>
+          Top Recommendation
+        </h2>
+
+      </div>
+
+      <div class="blog-container">
+        <div class="blog-item">
+
+          <h3>Yuntai Garden</h3>
+
+          <img src="yuntai.jpg" alt="image of yuntai flower garder">
+
+          <p>A peaceful garden filled with lush greenery, colourful flowers, and beautiful scenic views.</p>
+        </div>
+
+
+        <div class="blog-item">
+          <h3>Yongqing Fang‌</h3>
+          <img src="yongqingfang.jpg" alt="view of yongqingfang bridge">
+          <p>Experience traditional Lingnan architecture, rich cultural heritage, local shops, and modern cafés in a historic neighbourhood.</p>
+        </div>
+
+        <div class="blog-item">
+          <h3>Liuhua Lake Park</h3>
+          <img src="liuhuahu.jpg" alt="image of tempke of six banyun trees">
+          <p>Enjoy scenic lake views, landscaped gardens, walking paths, and relaxing outdoor spaces.</p>
+        </div>
+
+      </div>
+      
+      <div class="contact">
+        <h2>
+          Share Your Recommendations
+        </h2>
+        <p>
+          Have a favourite destination or a fun activity to recommend?<br>
+        Send me an email and share your ideas!
+        </p>
+        <a href="mailto:c696@uwaterloo.ca">Contact Me</a>
+      </div>
+      
+    </div>
+  </body>
+
+</html>

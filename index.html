@@ -7,21 +7,28 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Monomakh&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
 
     <style>
       body {
-        font-family: Arial, Helvetica, sans-serif;
+        font-family: "Libre Franklin", sans-serif;
+        font-style: normal;
         margin: 0px;
         padding: 0px;
         background-color: #FFFFFF;
         color: #000000;
       }
 
+        .container {
+          width: 1200px;
+          margin: 0 auto;
+          background-color: #FFFFFF;
+      }
+
       h1,
       h2,
       h3 {
-        font family: "Monomakh", system-ui;
+        font-family: "Noto Serif Display", serif;
         font-weight: 400;
         font-style: normal;
         color: #000000;
@@ -29,25 +36,25 @@
 
       h1 {
         font-size: 100px;
-        text-align: center;
+        text-align: left;
         color: #FFFFFF;
       }
 
       h2 {
-        font-size: 35px;
+        font-size: 42px;
         line-height: 1.2;
         margin-top: 10px;
       }
 
       h3 {
-        font-size: 17px;
+        font-size: 25px;
         line-height: 1.6;
         margin-top: 12px;
       }
 
       p {
-        font-size: 14px;
-        line-height: 1.6;
+        font-size: 22px;
+        line-height: 1.5;
         color: #000000;
       }
 
@@ -75,7 +82,7 @@
       }
 
       nav a:hover {
-        color: green;
+        color: gold;
       }
 
       .hero {
@@ -83,27 +90,33 @@
         background-size: cover;
         padding: 35px;
         height: 500px;
-        background-image: url("xinjiang.jpg");
-        object-fit: cover;
+        background-image: url("guangzhou.jpg");
+        display: flex;
+        /* Used W3school css center align */
+        align-items: center;
+      }
+      
+      .hero h1 {
+        font-family: "DM Serif Display", serif;
+        margin: 10px;
+        width: 50%;
+        line-height: 1;
       }
 
       .destination {
         display: grid;
         grid-template-columns: 33% 33% 33%;
-        gap: 20px;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 45px 45px 0px 45px;
+        padding: 0px 30px 45px 30px;
       }
+
       .destination-heading {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 45px 45px 0px 45px;
+        padding: 45px 70px 0px 70px;
+        margin-bottom: 0;
       }
 
       .grid-item {
-        padding: 15px;
-        margin: 10px;
+        padding: 10px;
+        margin: 0px;
       }
 
       .grid-item img {
@@ -114,39 +127,22 @@
 
       }
 
-      .grid-item h3 {
-        font-size: 17px;
-        margin-top: 12px;
-        margin-bottom: 5px;
-      }
 
-      .grid-item p {
-        font-size: 12px;
-        margin-top: 5px;
-        color: #000000;
-      }
-
-      .about-container {
+      .localfood {
         display: grid;
         grid-template-columns: 50% 50%;
         gap: 0px;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 60px 45px 20px 45px;
+        padding: 40px 30px 20px 30px;
       }
 
-      .about-item {
+      .localfood-item {
         padding: 20px;
       }
 
-      .about-item p {
-        font-size: 15px;
-      }
-
-      .about-item img {
+      .localfood-item img {
         border-radius: 15px;
         width: 100%;
-        height: 300px;
+        height: 350px;
         object-fit: cover;
 
       }
@@ -157,64 +153,42 @@
         padding: 40px 100px;
       }
 
-      .intro p {
-        font-size: 14px;
-      }
 
       .tour-container {
         display: grid;
         grid-template-columns: 33% 33% 33%;
-        gap: 0px;
-        max-width: 1200px;
-        margin: 0 auto;
         padding: 20px 30px;
       }
 
       .tour-item {
-        margin: 10px;
-        padding: 15px;
-      }
-
-      .tour-item p {
-        font-size: 14px;
+        margin: 0px;
+        padding: 10px;
       }
 
       .tour-item img {
-        height: 210px;
+        height: 280px;
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
       }
-        .tour-heading {
-          max-width: 1200px;
-          margin: 0 auto;
-          padding: 35px 45px 0px 45px;
-      
-      }
-      .tour.heading p {
-        font-size: 14px;
+
+      .tour-heading {
+        padding: 35px 45px 0px 45px;
       }
 
       .booking {
         text-align: center;
-        padding: 60px 70px;
-        max-width: 1200px;
-        margin: 0 auto;
-
+        padding: 60px 40px;
       }
 
       .booking h2 {
         margin: 15px auto;
       }
 
-      .booking p {
-        max-width: 700px;
-        font-size: 14px;
-        margin: 20px auto;
-      }
+
 
       .booking img {
-        border-radius: 20px;
+        border-radius: 15px;
         height: 200px;
         width: 100%;
         margin-top: 30px;
@@ -225,112 +199,110 @@
   </head>
 
   <body>
-    <nav>
-      <ul>
-        <li><a href="#">HOME</a></li>
-        <li><a href="#">DESTINATION</a></li>
-        <li><a href="#">ABOUT</a></li>
-        <li><a href="#">BOOK NOW</a></li>
-      </ul>
-    </nav>
+    <div class="container">
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="cuisine.html">CUISINE</a></li>
+          <li><a href="explore.html">EXPLORE</a></li>
+        </ul>    
+      </nav>
 
-    <div class="hero">
-      <h1>A Journey To The South</h1>
-    </div>
+      <header class="hero">
+        <h1> A Journey To The South</h1>
+      </header>
 
-    <div class="destination-heading">
-    <p>DESTINATION</p>
-    <h2>Explore new places and create lasting memories</h2>
-</div>
-    
-    <div class="destination">
-        
+      <div class="destination-heading">
+        <p>DESTINATION</p>
+        <h2>Explore New Places and Create Lasting Memories</h2>
+      </div>
+
+      <div class="destination">
+
         <div class="grid-item">
-        <img src="kunming.jpg" alt="image of kunmming seashore">
-        <h3>Erhai River</h3>
-        <p>From $500 / Per Person</p>
-      </div>
-
-      <div class="grid-item">
-        <img src="erhai.jpg" alt="image of erhai lake pathway">
-        <h3>Li Jiang</h3>
-        <p>From $800 / Per Person</p>
-      </div>
-
-      <div class="grid-item">
-        <img src="dalitown.jpg" alt="image of dali old town">
-        <h3>Dali Town</h3>
-        <p>From $600 / Per Person</p>
-      </div>
-    </div>
-
-    <div class="about-container">
-
-      <div class="about-item">
-        <p>WHO WE ARE</p>
-        <h2>Step Off The Map and Make Every Step Count</h2>
-        <p>We create thoughtful travel experiences that help you discover beautiful places, meet new people, and enjoy every moment of the journey.</p>
-      </div>
-      
-      <div class="about-item">
-        <img src="dali3.jpg" alt="image of dali mountain landscape">
-      </div>
-    </div>
-    
-    <div class="intro">
-      <p>
-        Travel is more than visiting somewhere new. It is about discovering different cultures, enjoying scenery, and making memories that stay with you. 
-      </p>
-    </div>
-    
-    <div class="tour-heading">
-      
-        <p>OUR TOUR</p>
-        <h2>
-          Explore Traveller stories and discover their favourite memories
-        </h2>
-  
+          <img src="gztower.jpg" alt="image of guangzhou canton tower" width="350" height="280">
+          <h3>Canton Tower</h3>
+          <p>From $500 / Per Person</p>
         </div>
-    
-    <div class="tour-container">
-  
-      <div class="tour-item">
-        <img src="dali2.jpg" alt="image of dali mountain view">
+
+        <div class="grid-item">
+          <img src="chimelongresort.jpg" alt="image of chimelong resort" width="350" height="280">
+          <h3>Chimelong Resort</h3>
+          <p>From $800 / Per Person</p>
+        </div>
+
+        <div class="grid-item">
+          <img src="beijingroad.jpg" alt="guangzhou beijing road square" width="350" height="280">
+          <h3>Beijing Road</h3>
+          <p>From $600 / Per Person</p>
+        </div>
+      </div>
+
+      <div class="localfood">
+
+        <div class="localfood-item">
+          <p>LOCAL FOOD</p>
+          <h2>Start Your Journey Through Guangzhou's Food Culture</h2>
+          <p>We create thoughtful travel experiences that help you discover beautiful places, meet new people,<br> and enjoy every moment of the journey.</p>
+        </div>
+
+        <div class="localfood-item">
+          <img src="streetfood.jpg" alt="guangzhou local food market" width="350" height="350">
+        </div>
+      </div>
+
+      <div class="intro">
         <p>
-          Discover local history and visit sepcial places with local guide
+          Travel is more than visiting somewhere new. It is about discovering different cultures, enjoying scenery, and making memories that stay with you.
         </p>
       </div>
-      
-      <div class="tour-item">
-        <img src="dali.jpg" alt="image of dali river landscape">
-        <p>
-          Enjoy peaceful views, fresh air, and beautiful landscape along the way.
-        </p>
+
+      <div class="tour-heading">
+
+        <p>ABOUT GUANGZHOU</p>
+        <h2>
+          Step Off The Map and Make Every Step Count
+        </h2>
+
       </div>
-      
-      <div class="tour-item">
-        <img src="yunnan2.jpg" alt="image of yunnan old town">
-      <p>
-        Explore charming streets, try local food, and experience their culture
-      </p>
-    </div>
-  </div>
-  
-    <div class="booking">
-      <p>
-        BOOK YOUR TRIP
-      </p>
-      
-      <p>
-        Start planning your next adventure. Discover new destinations, enjoy scenery, and make unforgettable memories.
-      </p>
-      
-      <img src="bus.jpg" alt="image of tour bus driving">
-      
+
+      <div class="tour-container">
+
+        <div class="tour-item">
+          <img src="dali2.jpg" alt="image of dali mountain view" width="350" height="280">
+          <p>
+            Discover local history and visit sepcial places with local guide
+          </p>
+        </div>
+
+        <div class="tour-item">
+          <img src="dali.jpg" alt="image of dali river landscape" width="350" height="280">
+          <p>
+            Enjoy peaceful views, fresh air, and beautiful landscape along the way.
+          </p>
+        </div>
+
+        <div class="tour-item">
+          <img src="yunnan2.jpg" alt="image of yunnan old town" width="350" height="280">
+          <p>
+            Explore charming streets, try local food, and experience their culture
+          </p>
+        </div>
+      </div>
+
+      <div class="booking">
+        <p>
+          BOOK YOUR TRIP
+        </p>
+
+        <p>
+          Start planning your next adventure. Discover new destinations, enjoy scenery, and make unforgettable memories.
+        </p>
+
+        <img src="bus.jpg" alt="image of tour bus driving">
+
+      </div>
     </div>
   </body>
 </html>
-    
-  
-
-   

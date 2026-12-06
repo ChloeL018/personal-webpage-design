@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <meta charset="UTF-8">
+    <title>Personal Webpage Design</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        font-family: "Libre Franklin", sans-serif;
+        margin: 0px;
+        padding: 0px;
+        background-color: #FFFFFF;
+        color: #000000;
+      }
+  
+        .container {
+          width: 1200px;
+          margin: 0 auto;
+          background-color: #FFFFFF;
+      }
+
+
+      nav {
+        padding: 20px 60px;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0px;
+        padding: 0px;
+        text-align: center;
+      }
+
+      nav li {
+        display: inline-block;
+        margin-left: 25px;
+        font-size: 20px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #000000;
+      }
+
+      nav a:hover {
+        color: #FFB300;
+      }
+    
+       h1,
+      h2,
+      h3 {
+        font-family: "Noto Serif Display", serif;
+        font-weight: 400;
+        font-style: normal;
+        color: #000000;
+      }
+
+      h1 {
+        font-size: 100px;
+        text-align: left;
+        color: #FFFFFF;
+      }
+
+      h2 {
+        font-size: 42px;
+        line-height: 1.2;
+        margin-top: 10px;
+      }
+
+      h3 {
+        font-size: 20px;
+        line-height: 1.6;
+        margin-top: 12px;
+      }
+        
+      .hero {
+        background-position: center;
+        background-size: cover;
+        padding: 35px;
+        height: 500px;
+        background-image: url("guangzhou3.jpg");
+        display: flex;
+        /* Used W3school css center align */
+        align-items: center;
+      }
+      
+      .hero h1 {
+        font-family: "DM Serif Display", serif;
+        margin: 10px;
+        width: 50%;
+        line-height: 1;
+      }
+
+
+      .food {
+        padding: 70px 80px 30px 80px;
+      }
+
+      .food-grid {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 20px;
+      }
+
+      .food-text p {
+        font-size: 22px;
+        color: #000000;
+      }
+
+      .food-images {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 15px;
+        padding: 10px;
+      }
+
+      .food-images img {
+        height: 190px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+
+      .data {
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+        padding: 50px 0px;
+        text-align: center;
+      }
+
+    
+      .data p {
+        font-size: 22px;
+        margin-top: 0px;
+        color: #000000;
+        text-align: center;
+      }
+
+     
+      .explore {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 30px;
+        padding: 50px 0px 100px 0px;
+      }
+
+      .explore-item {
+        padding: 30px;
+        border: 1px solid #000000;
+        border-radius: 30px;
+      }
+      
+      .explore-item h2 {
+        font-size: 35px;
+        height: 100px;
+      }
+      
+      .explore-item p {
+        font-size: 22px;
+        height: 100px;
+      }
+
+      .explore-item img {
+        height: 250px;
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+        margin-top: 20px;
+        margin-bottom: 10px;
+      }
+      
+      .table-container {
+        padding: 30px 30px;
+      }
+      .table {
+        width: 100%;
+        margin-top: 20px;
+        border-collapse: collapse;
+      }
+      .table-container h2 {
+        text-align: center;
+      }
+      
+      .table-container p {
+        font-size: 22px;
+        text-align: center;
+        padding-top: 10px;
+        padding-bottom: 30px;
+      }
+      
+      td {
+        font-family: "Libre Franklin", sans-serif;
+        border: 1px solid #000000;
+        text-align: left;
+        padding: 17px;
+        font-size: 20px;
+      }
+      
+      th {
+        font-family: "Noto Serif Display", serif;
+        font-weight: bold;
+        border: 1px solid #000000;
+        text-align: left;
+        padding: 17px;
+        font-size: 22px;
+      }
+      
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="cuisine.html">CUISINE</a></li>
+          <li><a href="explore.html">EXPLORE</a></li>
+        </ul>    
+      </nav>
+
+      <header class="hero">
+        <h1> A Journey To The South</h1>
+      </header>
+
+      <div class="food">
+        <div class="food-grid">
+          <div class="food-text">
+            <p>Explore</p>
+
+            <h2>A closer look at Guangzhou and what makes the city unique.</h2>
+
+            <p>
+              Guangzhou, a vibrant city in southern China known for its rich history, Cantonese cuisine,<br>and modern city life.
+            </p>
+
+          </div>
+
+          <div class="food-images">
+            <img src="wanxiangcheng.jpg" alt="guangzhou newly open mall" width="600" height="400">
+
+            <img src="chenjiasi.jpg" alt="guangzhou cultural Chen Clan Academy" width="600" height="400">
+
+            <img src="guangdongmuseum.jpg" alt="guangdong province museum" width="600" height="400">
+
+            <img src="xihuaroad.jpg" alt="xihua road view" width="600" height="400">
+          </div>
+
+        </div>
+
+        <div class="data">
+          <div>
+            <h2>61M+</h2>
+
+            <p>Overnight Visitors</p>
+          </div>
+
+          <div>
+            <h2>7,434 km²</h2>
+            <p>Total City Area</p>
+          </div>
+
+          <div>
+            <h2>19M+</h2>
+            <p>Residents</p>
+          </div>
+
+          <div>
+            <h2>
+              114
+            </h2>
+            <p>
+              Tourist Attractions
+            </p>
+          </div>
+
+        </div>
+
+       
+
+        <div class="explore">
+      
+          <div class="explore-item">
+            <h2>Explore Guangzhou Travel Guide</h2>
+            <p>Your essential guide to Guangzhou, featuring must-see attractions, local experiences, transport options, accommodation, and travel insights.</p>
+
+            <img src="guide.jpg" alt="description of image" width="400" height="400">
+
+          </div>
+          <div class="explore-item">
+            <h2>Tianhuan Christmas Market</h2>
+            <p>Enjoy festive decorations, holiday treats, shopping, and Christmas celebrations at Tianhuan.</p>
+
+            <img src="tianhuan.jpg" alt="description of image" width="400" height="400">
+
+          </div>
+          
+          <div class="explore-item">
+              <h2>China Extends Unilateral Visa-Free Policy</h2>
+            <p>China officially announces an extension of its unilateral visa-free travel policy, allowing eligible international visitors to explore the country without a visa.</p>
+
+            <img src="visapolicy.jpg" alt="image of china canada leaders" width="400" height="500">
+
+          </div>
+          
+          <div class="explore-item">
+            <h2>Transportation Guide: Getting Around the City</h2>
+            <p>A practical guide to navigating Guangzhou's efficient metro, buses, taxis, and other transportation options with ease.</p>
+            <img src="metro.jpg" alt="photo of guangzhou metro station" width="400" height="500">
+          </div>
+          
+        </div>
+
+        
+        <div class="table-container">
+          
+           <h2>
+          Guangzhou Local Services
+        </h2>
+        
+        <p>
+          Important contact information for visitors travelling in Guangzhou
+        </p>
+        
+          <table class="table">
+  <tr>
+    <th>Service</th>
+    <th>Contact Number</th>
+    <th>Purpose</th>
+  </tr>
+          
+  <tr>
+    <td>Police Emergency</td>
+    <td>110</td>
+    <td>Police assistance</td>
+  </tr>
+  <tr>
+    <td>Ambulance</td>
+    <td>120</td>
+    <td>Medical emergency</td>
+  </tr>
+          
+  <tr>
+    <td>Multilingual Public Service Hotline</td>
+    <td>960169</td>
+    <td>English interpretation and help with local government services</td>
+  </tr>
+          
+   <tr>
+    <td>Government Service Hotline</td>
+    <td>12345</td>
+    <td>General government inquiries and public service issues</td>
+  </tr>
+          
+  <tr>
+    <td>Immigration Service Hotline</td>
+    <td>12367</td>
+    <td>Visa, entry, exit, and immigration inquiries</td>
+  </tr>
+    
+</table>
+      
+        </div>
+        
+      </div>
+    </div>
+
+  </body>
+</html>
