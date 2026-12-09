@@ -6,7 +6,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Noto+Serif+SC:wght@200..900&display=swap" rel="stylesheet">
+
 
     <style>
       body {
@@ -35,7 +36,7 @@
 
       h1 {
         font-size: 100px;
-        text-align: left;
+        text-align: center;
         color: #FFFFFF;
       }
 
@@ -81,9 +82,9 @@
       }
 
       nav a:hover {
-        color: green;
+        color: #FFB300;
       }
-      
+
       .hero {
         background-position: center;
         background-size: cover;
@@ -91,24 +92,34 @@
         height: 500px;
         background-image: url("restaurant.jpg");
         display: flex;
-        /* Used W3school css center align */
+        /*Copied from: https://www.w3schools.com/css/css_background_image.asp
+        Author: W3schools 
+        Name: CSS background image
+        Description: Used it for understanding how to add background image to hero section
+        Date retrieved: November 23rd, 2026*/
         align-items: center;
       }
-      
+
       .hero h1 {
         font-family: "DM Serif Display", serif;
         margin: 10px;
-        width: 50%;
+        width: 100%;
         line-height: 1;
+        text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.6);
+         /*Copied from: https://www.w3schools.com/tools/tool_text_shadow.php
+        Author: W3schools 
+        Name: CSS Text Shadow Generator
+        Description: Used for creating a text-shadow effect for the heading
+        Date retrieved: November 23rd, 2026*/
+        text-align: center;
       }
 
       .recommendation {
         text-align: center;
-        padding: 60px 80px;
+        padding: 60px 80px 20px 80px;
       }
 
       .recommendation p {
-        font-size: 22px;
         margin-bottom: 35px;
       }
 
@@ -116,7 +127,7 @@
         display: grid;
         grid-template-columns: 32% 32% 32%;
         gap: 2%;
-        padding: 0px 0px 50px 0px;
+        padding: 0px;
       }
 
       .foodlist img {
@@ -124,12 +135,43 @@
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 23rd, 2026*/
       }
+
+      .foodlistt-item {
+        text-align: center;
+      }
+
+      .foodlist-item {
+        margin-top: 15px;
+        margin-bottom: 6px;
+        font-size: 20px;
+      }
+
+      .foodlist-item h3 {
+        font-size: 24px;
+        text-align: left;
+      }
+
+      .foodlist-item p {
+        line-height: 1.5;
+        margin-top: 0px;
+        font-size: 17px;
+        text-align: left;
+      }
+
 
       .description {
-        padding: 50px 100px;
+        padding: 20px 80px 50px 80px;
       }
 
+      .description h2 {
+        text-align: center;
+      }
 
       .description-grid {
         display: grid;
@@ -158,7 +200,7 @@
         margin-top: 0px;
       }
 
-      .restaurants-item h3 a{
+      .restaurants-item h3 a {
         margin-top: 0;
         color: #000000;
         text-decoration: none;
@@ -169,7 +211,17 @@
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 23rd, 2026*/
       }
+
+      .chinese-text {
+        font-family: "Noto Serif SC", serif;
+      }
+      
     </style>
   </head>
   <body>
@@ -177,15 +229,16 @@
     <div class="container">
       <nav>
         <ul>
-          <li><a href="index.html">HOME</a></li>
-          <li><a href="about.html">ABOUT</a></li>
-          <li><a href="cuisine.html">CUISINE</a></li>
-          <li><a href="explore.html">EXPLORE</a></li>
-        </ul>    
+           <!-- Used Chatgpt to help understand how to connect different HTML pages through the navigation bar -->
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destination</a></li>
+          <li><a href="cuisine.html">Cuisine</a></li>
+        </ul>
       </nav>
 
       <header class="hero">
-        <h1> Local Cuisine</h1>
+        <h1>Local Cuisine</h1>
       </header>
 
       <div class="recommendation">
@@ -198,12 +251,62 @@
         </p>
 
         <div class="foodlist">
-          <img src="dumpling.jpg" alt="image of soup dumpling dim sum" width="360" height="280">
-          <img src="baozaifan.jpg" alt="guangzhou style rice bowl" width="360" height="280">
-          <img src="ricenoodle.jpg" alt="fried noodle with beef" width="360" height="280">
-          <img src="tongsui.jpg" alt="guangzhou sweet soup" width="360" height="280">
-          <img src="changfen.jpg" alt="traditional rice noodle roll" width="360" height="280">
-          <img src="pineapplebun.jpg" alt="hongkong style pineapple bun" width="360" height="280">
+          <div class="foodlist-item">
+            <img src="dumpling.jpg" alt="image of soup dumpling dim sum" width="360" height="280">
+            <h3>
+              Soup Dumpling
+            </h3>
+            <p>
+              Dumplings filled with juicy pork and warm soup
+            </p>
+          </div>
+
+          <div class="foodlist-item">
+            <img src="baozaifan.jpg" alt="guangzhou style rice bowl" width="360" height="280">
+            <h3>
+              Clay Pot Rice
+            </h3>
+            <p>
+              Traditional rice cooked in a clay pot with savoury toppings.</p>
+          </div>
+
+          <div class="foodlist-item">
+            <img src="ricenoodle.jpg" alt="fried noodle with beef" width="360" height="280">
+
+            <h3>
+              Beef Chow Fun
+            </h3>
+            <p>
+              Stir-fried rice noodles with tender beef and vegetables
+            </p>
+          </div>
+          <div class="foodlist-item">
+            <img src="tongsui.jpg" alt="guangzhou sweet soup" width="360" height="280">
+            <h3>
+              Tong Sui
+            </h3>
+            <p>
+              A traditional Cantonese sweet soup enjoyed as a dessert
+            </p>
+          </div>
+          <div class="foodlist-item">
+            <img src="changfen.jpg" alt="traditional rice noodle roll" width="360" height="280">
+            <h3>
+              Rice Noodle Rolls
+            </h3>
+            <p>
+              Soft and silky rice rolls served with soy sauce
+            </p>
+          </div>
+          <div class="foodlist-item">
+            <img src="pineapplebun.jpg" alt="hongkong style pineapple bun" width="360" height="280">
+            <h3>
+              Pineapple Bun
+            </h3>
+            <p>
+              A fluffy bun topped with a sweet and crispy golden crust
+            </p>
+          </div>
         </div>
       </div>
 
@@ -219,7 +322,8 @@
             </p>
           </div>
           <div>
-            <p>
+            <p class="chinese-text">
+                <!-- Used ChatGPT to understand how to add classes to a paragraph element, specifically for chinese text -->
               广州，作为中国首个荣获“中华美食之都”与“国际美食之都”双料称号的城市，其饮食文化早已超越了果腹的范畴，成为一种深入骨髓的生活信仰。这里既有传承百年的老字号坚守，又有融合中西的创新活力，“食在广州”不仅是一句口号，更是这座城市开放、包容、务实精神的味蕾表达
             </p>
           </div>
@@ -233,7 +337,9 @@
           <img src="laiheen.jpg" alt="image of laiheen restaurant" width="360" height="250">
           <div>
             <h3>
-              <a href="https://laiwahheen.com/">Lai Heen
+              <a href="https://laiwahheen.com/">Lai Heen<span class="chinese-text"> | 麗華軒</span>
+                <!--Used Chatgpt to understand how to apply separate CSS classes to Chinese text using <span>, allowing Chinese characters to use a different font from the surrounding English text -->
+              
               </a>
             </h3>
             <p>
@@ -245,7 +351,9 @@
           <img src="bingsheng.jpg" alt="image of bingsheng restaurant dish" width="360" height="250">
           <div>
             <h3>
-              <a href="https://www.bingsheng.com/">Bing Sheng Mansion
+              <a href="https://www.bingsheng.com/">Bing Sheng Mansion<span class="chinese-text"> | 炳胜公馆</span>
+                 <!--Used Chatgpt to understand how to apply separate CSS classes to Chinese text using <span>, allowing Chinese characters to use a different font from the surrounding English text -->
+                
               </a>
             </h3>
             <p>
@@ -256,7 +364,8 @@
         <div class="restaurants-item">
           <img src="yuyueheen.jpg" alt="image of yuyueheen restaurant" width="360" height="250">
           <div>
-            <h3><a href="https://www.fourseasons.com/guangzhou/dining/restaurants/yu_yue_heen/">Yu Yue Heen
+            <h3><a href="https://www.fourseasons.com/guangzhou/dining/restaurants/yu_yue_heen/">Yu Yue Heen<span class="chinese-text"> | 愉粤轩</span>
+               <!--Used Chatgpt to understand how to apply separate CSS classes to Chinese text using <span>, allowing Chinese characters to use a different font from the surrounding English text -->
               </a>
 
             </h3>
@@ -269,8 +378,9 @@
           <img src="jaderiver.jpg" alt="image of jade river restaurant" width="360" height="250">
           <div>
             <h3>
-              <a href="https://meetguangzhou.com/cn/food/yutangchunnuan">Jade River</a>
-  
+              <a href="https://meetguangzhou.com/cn/food/yutangchunnuan">Jade River<span class="chinese-text"> |玉堂春暖</span> </a>
+               <!--Used Chatgpt to understand how to apply separate CSS classes to Chinese text using <span>, allowing Chinese characters to use a different font from the surrounding English text -->
+
             </h3>
             <p>
               Known for its traditional Cantonese cuisine and dim sum, the restaurant offers a glimpse into Guangzhou's traditional tea-drinking culture and classic dining traditions.
@@ -280,6 +390,6 @@
         </div>
       </div>
     </div>
-  
+
   </body>
 </html>

@@ -4,10 +4,9 @@
     <meta charset="UTF-8">
     <title>Personal Webpage Design</title>
 
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Noto+Serif+SC:wght@200..900&display=swap" rel="stylesheet">
 
     <style>
       body {
@@ -17,11 +16,11 @@
         background-color: #FFFFFF;
         color: #000000;
       }
-  
-        .container {
-          width: 1200px;
-          margin: 0 auto;
-          background-color: #FFFFFF;
+
+      .container {
+        width: 1200px;
+        margin: 0 auto;
+        background-color: #FFFFFF;
       }
 
 
@@ -50,8 +49,8 @@
       nav a:hover {
         color: #FFB300;
       }
-    
-       h1,
+
+      h1,
       h2,
       h3 {
         font-family: "Noto Serif Display", serif;
@@ -62,7 +61,7 @@
 
       h1 {
         font-size: 100px;
-        text-align: left;
+        text-align: center;
         color: #FFFFFF;
       }
 
@@ -77,53 +76,73 @@
         line-height: 1.6;
         margin-top: 12px;
       }
-        
+
       .hero {
         background-position: center;
         background-size: cover;
         padding: 35px;
         height: 500px;
         background-image: url("guangzhou3.jpg");
+           /*Copied from: https://www.w3schools.com/css/css_background_image.asp
+        Author: W3schools 
+        Name: CSS background image
+        Description: Used it for understanding how to add background image to hero section
+        Date retrieved: November 29th, 2026*/
         display: flex;
-        /* Used W3school css center align */
         align-items: center;
+        /*Copied from: https://www.w3schools.com/css/css3_flexbox_container_align.asp
+        Author: W3schools 
+        Name: CSS align-items Property
+        Description: Used display flex and align items to vertically center the heading within the hero section
+        Date retrieved: November 29th, 2026*/
       }
-      
+
       .hero h1 {
         font-family: "DM Serif Display", serif;
         margin: 10px;
-        width: 50%;
+        width: 100%;
         line-height: 1;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+        /*Copied from: https://www.w3schools.com/tools/tool_text_shadow.php
+        Author: W3schools 
+        Name: CSS Text Shadow Generator
+        Description: Used for creating a text-shadow effect for the heading
+        Date retrieved: November 29th, 2026*/
       }
 
 
-      .food {
+      .intro {
         padding: 70px 80px 30px 80px;
       }
 
-      .food-grid {
+      .intro-grid {
         display: grid;
         grid-template-columns: 48% 48%;
         gap: 20px;
       }
 
-      .food-text p {
+      .intro-text p {
         font-size: 22px;
         color: #000000;
       }
 
-      .food-images {
+      .intro-images {
         display: grid;
         grid-template-columns: 48% 48%;
         gap: 15px;
         padding: 10px;
       }
 
-      .food-images img {
+      .intro-images img {
         height: 190px;
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 29th, 2026*/
       }
 
       .data {
@@ -132,8 +151,8 @@
         padding: 50px 0px;
         text-align: center;
       }
-
     
+
       .data p {
         font-size: 22px;
         margin-top: 0px;
@@ -141,12 +160,12 @@
         text-align: center;
       }
 
-     
+
       .explore {
         display: grid;
         grid-template-columns: 48% 48%;
         gap: 30px;
-        padding: 50px 0px 100px 0px;
+        padding: 50px 0px 40px 0px;
       }
 
       .explore-item {
@@ -154,12 +173,29 @@
         border: 1px solid #000000;
         border-radius: 30px;
       }
-      
+
+      .explore-heading {
+        padding: 10px 30px 30px 30px;
+      }
+
+      .explore-heading h2 {
+        text-align: center;
+        margin-bottom: 5px;
+      }
+
+      .explore-heading p {
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 0px;
+        margin-bottom: 0px;
+        font-size: 22px;
+      }
+
       .explore-item h2 {
         font-size: 35px;
         height: 100px;
       }
-      
+
       .explore-item p {
         font-size: 22px;
         height: 100px;
@@ -170,29 +206,55 @@
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 29th, 2026*/
         margin-top: 20px;
         margin-bottom: 10px;
       }
-      
+
+      .learn-more {
+        display: inline-block;
+        padding: 12px 25px;
+        text-decoration: none;
+        color: #000000;
+        border-radius: 15px;
+        border: 1px solid #000000;
+        font-size: 16px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-size: 20px;
+      }
+
+      .learn-more:hover { /* Used Chatgpt to understand how to link the button to external articles.*/
+
+        background-color: #000000;
+        color: #FFFFFF;
+      }
+
       .table-container {
         padding: 30px 30px;
       }
+
       .table {
         width: 100%;
         margin-top: 20px;
         border-collapse: collapse;
       }
+
       .table-container h2 {
         text-align: center;
       }
-      
+
       .table-container p {
         font-size: 22px;
         text-align: center;
         padding-top: 10px;
         padding-bottom: 30px;
       }
-      
+
       td {
         font-family: "Libre Franklin", sans-serif;
         border: 1px solid #000000;
@@ -200,7 +262,7 @@
         padding: 17px;
         font-size: 20px;
       }
-      
+
       th {
         font-family: "Noto Serif Display", serif;
         font-weight: bold;
@@ -209,7 +271,6 @@
         padding: 17px;
         font-size: 22px;
       }
-      
     </style>
   </head>
 
@@ -218,22 +279,21 @@
 
       <nav>
         <ul>
-          <li><a href="index.html">HOME</a></li>
-          <li><a href="about.html">ABOUT</a></li>
-          <li><a href="cuisine.html">CUISINE</a></li>
-          <li><a href="explore.html">EXPLORE</a></li>
-        </ul>    
+          <!-- Used Chatgpt to help understand how to connect different HTML pages through the navigation bar -->
+          <li><a href="index.html">Home</a></li> 
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destination</a></li>
+          <li><a href="cuisine.html">Cuisine</a></li>
+        </ul>
       </nav>
 
       <header class="hero">
-        <h1> A Journey To The South</h1>
+        <h1>Every Corner<br>Has a Story</h1>
       </header>
 
-      <div class="food">
-        <div class="food-grid">
-          <div class="food-text">
-            <p>Explore</p>
-
+      <div class="intro">
+        <div class="intro-grid">
+          <div class="intro-text">
             <h2>A closer look at Guangzhou and what makes the city unique.</h2>
 
             <p>
@@ -242,7 +302,7 @@
 
           </div>
 
-          <div class="food-images">
+          <div class="intro-images">
             <img src="wanxiangcheng.jpg" alt="guangzhou newly open mall" width="600" height="400">
 
             <img src="chenjiasi.jpg" alt="guangzhou cultural Chen Clan Academy" width="600" height="400">
@@ -282,92 +342,114 @@
 
         </div>
 
-       
+        <div class="explore-heading">
+
+
+          <h2>
+            Read Articles
+          </h2>
+
+          <p>
+            Read helpful articles and explore useful travel information about Guangzhou
+          </p>
+        </div>
 
         <div class="explore">
-      
+
           <div class="explore-item">
-            <h2>Explore Guangzhou Travel Guide</h2>
+            <h2>
+              Explore Guangzhou Travel Guide
+            </h2>
             <p>Your essential guide to Guangzhou, featuring must-see attractions, local experiences, transport options, accommodation, and travel insights.</p>
 
-            <img src="guide.jpg" alt="description of image" width="400" height="400">
+            <a href="https://www.gz.gov.cn/attachment/7/7792/7792046/10199330.pdf?utm_source=chatgpt.com#page=6" class="learn-more">Learn more</a>
+             <!-- Used Chatgpt to learn how to use HTML anchor tags with the CSS class class="learn-more" to connect and style the Learn More buttons -->
+
+            <img src="guide.jpg" alt="guangzhou government city guide" width="400" height="400">
 
           </div>
           <div class="explore-item">
             <h2>Tianhuan Christmas Market</h2>
             <p>Enjoy festive decorations, holiday treats, shopping, and Christmas celebrations at Tianhuan.</p>
 
-            <img src="tianhuan.jpg" alt="description of image" width="400" height="400">
+            <a href="https://www.trip.com/moments/detail/guangzhou-152-159118912/" class="learn-more">Learn more</a>
+
+            <img src="tianhuan.jpg" alt="tianhuan christmas night market" width="400" height="400">
 
           </div>
-          
+
           <div class="explore-item">
-              <h2>China Extends Unilateral Visa-Free Policy</h2>
+            <h2> China Extends Unilateral Visa-Free Policy </h2>
             <p>China officially announces an extension of its unilateral visa-free travel policy, allowing eligible international visitors to explore the country without a visa.</p>
 
-            <img src="visapolicy.jpg" alt="image of china canada leaders" width="400" height="500">
+            <a href="https://www.visaforchina.cn/HEL4_EN/tongzhigonggao/588024616786726912.html" class="learn-more">Learn more</a>
+
+            <img src="visapolicy.jpg" alt="China and canada leaders meeting" width="400" height="500">
 
           </div>
-          
+
           <div class="explore-item">
-            <h2>Transportation Guide: Getting Around the City</h2>
+            <h2>Transportation Guide: Getting Around the City
+            </h2>
             <p>A practical guide to navigating Guangzhou's efficient metro, buses, taxis, and other transportation options with ease.</p>
+
+            <a href="https://my.trip.com/guide/info/transport-in-guangzhou.html" class="learn-more">Learn more</a>
             <img src="metro.jpg" alt="photo of guangzhou metro station" width="400" height="500">
           </div>
-          
+
         </div>
 
-        
+
         <div class="table-container">
-          
-           <h2>
-          Guangzhou Local Services
-        </h2>
-        
-        <p>
-          Important contact information for visitors travelling in Guangzhou
-        </p>
-        
+
+          <h2>
+            Guangzhou Local Services
+          </h2>
+
+          <p>
+            Important contact information for visitors travelling in Guangzhou
+          </p>
+
           <table class="table">
-  <tr>
-    <th>Service</th>
-    <th>Contact Number</th>
-    <th>Purpose</th>
-  </tr>
-          
-  <tr>
-    <td>Police Emergency</td>
-    <td>110</td>
-    <td>Police assistance</td>
-  </tr>
-  <tr>
-    <td>Ambulance</td>
-    <td>120</td>
-    <td>Medical emergency</td>
-  </tr>
-          
-  <tr>
-    <td>Multilingual Public Service Hotline</td>
-    <td>960169</td>
-    <td>English interpretation and help with local government services</td>
-  </tr>
-          
-   <tr>
-    <td>Government Service Hotline</td>
-    <td>12345</td>
-    <td>General government inquiries and public service issues</td>
-  </tr>
-          
-  <tr>
-    <td>Immigration Service Hotline</td>
-    <td>12367</td>
-    <td>Visa, entry, exit, and immigration inquiries</td>
-  </tr>
-    
-</table>
-      
+            <tr>
+              <th>Service</th>
+              <th>Contact Number</th>
+              <th>Purpose</th>
+            </tr>
+
+            <tr>
+              <td>Police Emergency</td>
+              <td>110</td>
+              <td>Police assistance</td>
+            </tr>
+            <tr>
+              <td>Ambulance</td>
+              <td>120</td>
+              <td>Medical emergency</td>
+            </tr>
+
+            <tr>
+              <td>Multilingual Public Service Hotline</td>
+              <td>960169</td>
+              <td>English interpretation and help with local government services</td>
+            </tr>
+
+            <tr>
+              <td>Government Service Hotline</td>
+              <td>12345</td>
+              <td>General government inquiries and public service issues</td>
+            </tr>
+
+            <tr>
+              <td>Immigration Service Hotline</td>
+              <td>12367</td>
+              <td>Visa, entry, exit, and immigration inquiries</td>
+            </tr>
+
+          </table>
+
         </div>
-        
+
       </div>
     </div>
 

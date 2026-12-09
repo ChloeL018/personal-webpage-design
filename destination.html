@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <title>Personal Webpage Design</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=UoqMunThenKhung&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&family=Noto+Serif+SC:wght@200..900&display=swap" rel="stylesheet">
+    
     <style>
       body {
         font-family: "Libre Franklin", sans-serif;
@@ -36,12 +36,11 @@
 
       h1 {
         font-size: 100px;
-        text-align: left;
+        text-align: center;
         color: #FFFFFF;
       }
 
       h2 {
-        font-family: "Noto Serif Display", serif;
         font-size: 42px;
         line-height: 1.2;
         margin-top: 10px;
@@ -50,20 +49,17 @@
       }
 
       h3 {
-        font-size: 25px;
+        font-size: 30px;
         margin-top: 20px;
         margin-bottom: 0px;
         text-align: left;
       }
 
       p {
-        font-size: 20px;
+        font-size: 22px;
         line-height: 1.4;
         color: #000000;
         margin-top: 0px;
-
-
-
       }
 
       nav {
@@ -90,7 +86,7 @@
       }
 
       nav a:hover {
-        color: green;
+        color: #FFB300;
       }
 
       .hero {
@@ -100,15 +96,25 @@
         height: 500px;
         background-image: url("guangzhou2.jpg");
         display: flex;
-        /* Used W3school css center align */
         align-items: center;
+        /*Copied from: https://www.w3schools.com/css/css3_flexbox_container_align.asp
+        Author: W3schools 
+        Name: CSS align-items Property
+        Description: Used display flex and align items to vertically center the heading within the hero section
+        Date retrieved: November 19th, 2026*/
       }
 
       .hero h1 {
         font-family: "DM Serif Display", serif;
         margin: 10px;
-        width: 50%;
+        width: 100%;
         line-height: 1;
+        text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.6);
+        /*Copied from: https://www.w3schools.com/tools/tool_text_shadow.php
+        Author: W3schools 
+        Name: CSS Text Shadow Generator
+        Description: Used for creating a text-shadow effect for the heading
+        Date retrieved: Novemer 19th, 2026*/
       }
 
 
@@ -119,16 +125,20 @@
         padding: 80px 60px 30px;
       }
 
-      .grid-item {
+      .destinationgrid-item {
         padding: 20px;
       }
 
-
-      .grid-item img {
+      .destinationgrid-item img {
         height: 500px;
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 19th, 2026*/
       }
 
 
@@ -143,12 +153,16 @@
         padding: 20px;
       }
 
-
       .process-item img {
         height: 500px;
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 19th, 2026*/
       }
 
       .blog-container {
@@ -182,35 +196,40 @@
         width: 100%;
         border-radius: 15px;
         object-fit: cover;
+        /*Copied from: https://www.w3schools.com/css/css3_object-fit.asp
+        Author: W3schools 
+        Name: CSS object-fit Property
+        Description:Used for making sure the image fills the container
+        Date retrieved: November 19th, 2026*/
       }
-      
+
       .contact {
         padding: 50px 80px;
         text-align: center;
       }
-      
+
       .contact h2 {
         text-align: center;
       }
-      
+
       .contact p {
-        margin-bottom: 25px; 
+        margin-bottom: 25px;
       }
-      
+
       .contact a {
         display: inline-block;
         padding: 12px 25px;
-        border-radius: 5px;
+        border-radius: 15px;
+        border: 1px solid #000000;
         text-decoration: none;
-        background-color: grey;
-        color: #FFFFFF;
-      }
-      
-      .contact a:hover {
-        background-color: gold;
+        color: #000000;
+        font-size: 20px;
       }
 
-      
+      .contact a:hover {
+        background-color: #000000;
+        color: #FFFFFF;
+      }
     </style>
 
 
@@ -221,19 +240,20 @@
 
       <nav>
         <ul>
-          <li><a href="index.html">HOME</a></li>
-          <li><a href="about.html">ABOUT</a></li>
-          <li><a href="cuisine.html">CUISINE</a></li>
-          <li><a href="explore.html">EXPLORE</a></li>
+           <!-- Used Chatgpt to help understand how to connect different HTML pages through the navigation bar -->
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destination</a></li>
+          <li><a href="cuisine.html">Cuisine</a></li>
         </ul>
       </nav>
 
       <header class="hero">
-        <h1> A Journey To The South</h1>
+        <h1>Places Worth <br>Exploring</h1>
       </header>
 
       <div class="destination">
-        <div class="grid-item">
+        <div class="destinationgrid-item">
 
           <h2>
             Explore the Beauty of Guangzhou
@@ -244,8 +264,8 @@
           </p>
 
         </div>
-        <div class="grid-item">
-          <img src="cathedral.jpg" alt="image of Sacred Heart Cathedral">
+        <div class="destinationgrid-item">
+          <img src="cathedral.jpg" alt="image of Sacred Heart Cathedral" width="500" height="500">
         </div>
 
 
@@ -253,7 +273,7 @@
 
       <div class="process-container">
         <div class="process-item">
-          <img src="tianhe.jpg" alt="image of tianhe area">
+          <img src="tianhe.jpg" alt="image of tianhe area" width="500" height="500">
         </div>
 
         <div class="process-item">
@@ -304,7 +324,7 @@
 
           <h3>Yuntai Garden</h3>
 
-          <img src="yuntai.jpg" alt="image of yuntai flower garder">
+          <img src="yuntai.jpg" alt="image of yuntai flower garder" width="350" height="230">
 
           <p>A peaceful garden filled with lush greenery, colourful flowers, and beautiful scenic views.</p>
         </div>
@@ -312,29 +332,29 @@
 
         <div class="blog-item">
           <h3>Yongqing Fang‌</h3>
-          <img src="yongqingfang.jpg" alt="view of yongqingfang bridge">
+          <img src="yongqingfang.jpg" alt="night view of yongqingfang bridge" width="350" height="230">
           <p>Experience traditional Lingnan architecture, rich cultural heritage, local shops, and modern cafés in a historic neighbourhood.</p>
         </div>
 
         <div class="blog-item">
           <h3>Liuhua Lake Park</h3>
-          <img src="liuhuahu.jpg" alt="image of tempke of six banyun trees">
+          <img src="liuhuahu.jpg" alt="liuhuahu lake building view" width="350" height="230">
           <p>Enjoy scenic lake views, landscaped gardens, walking paths, and relaxing outdoor spaces.</p>
         </div>
 
       </div>
-      
+
       <div class="contact">
         <h2>
           Share Your Recommendations
         </h2>
         <p>
           Have a favourite destination or a fun activity to recommend?<br>
-        Send me an email and share your ideas!
+          Send me an email and share your ideas!
         </p>
         <a href="mailto:c696@uwaterloo.ca">Contact Me</a>
       </div>
-      
+
     </div>
   </body>
 
